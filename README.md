@@ -20,7 +20,7 @@ https://almawakebschool-my.sharepoint.com/:w:/g/personal/omar_sandouka_amg_sch_a
 
 ## 1. Executive Leadership
 
-### CEO – Omar Sanduka
+### CEO – @fivenicebb
 **Chief Executive Officer**
 
 - Leads the company and establishes its overall vision and direction.
