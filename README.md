@@ -1,92 +1,49 @@
-# Krypt
-A local container with hardware-backed key protection, and encrypted wallet and trading system.
-
-
-WIP
-
-
-https://almawakebschool-my.sharepoint.com/:w:/g/personal/omar_sandouka_amg_sch_ae/IQCfCjt8a-FyToOal5P0P3_RAUGbhQqUZEVxSiu-oxn5MF4?e=ZLV4hY
-
-
-
 # KRYPT
-## Executive Team & Organizational Structure
+### A Local Container with Hardware-Backed Key Protection and an Encrypted Wallet & Trading System
 
-**Company:** Krypt  
-**Team Size:** 5 Founding Members  
-**Current Phase:** Prototype Development & Competition Preparation
-
----
-
-## 1. Executive Leadership
-
-### CEO – @fivenicebb
-**Chief Executive Officer**
-
-- Leads the company and establishes its overall vision and direction.
-- Oversees all departments and executive members.
-- Makes strategic decisions and supervises company progress.
-- Represents Krypt at an executive level.
-- Ensures that the team remains aligned with its objectives.
-
-### COO – Omar Bakir
-**Chief Operating Officer**
-
-- Oversees daily company operations and internal coordination.
-- Manages team organization, responsibilities and deadlines.
-- Handles Human Resources and internal administration.
-- Monitors project progress and ensures tasks are completed.
-- Coordinates communication between departments.
-
-### CTO – Jawad
-**Chief Technology Officer**
-
-- Leads the technical development of Krypt.
-- Oversees software architecture and technical infrastructure.
-- Supervises frontend and backend development.
-- Manages AI integrations and technical implementation.
-- Ensures prototype functionality, reliability and security.
-
-### CRO – Nikola Despot
-**Chief Relations Officer**
-
-- Oversees company communications and public relations.
-- Represents Krypt during presentations and competitions.
-- Coordinates the company's pitch and presentation strategy.
-- Manages communication with judges, potential partners and external stakeholders.
-- Ensures professional company representation.
-
-### CPO – Fares Halabi
-**Chief Product Officer**
-
-- Oversees product vision and development priorities.
-- Defines product features and functionality.
-- Coordinates product research and planning.
-- Focuses on user experience and interface requirements.
-- Ensures the prototype meets its intended objectives.
+**Project Status:** Prototype Development  
+**Team Size:** 6 Founding Members  
+**Development Phase:** Competition Preparation
 
 ---
 
-## 2. Department Structure
+## 1. Project Overview
 
-| Department | Responsible Executive |
-|---|---|
-| Executive Management | CEO |
-| Operations & Human Resources | COO |
-| Technology & Engineering | CTO |
-| Public Relations & Communications | CRO |
-| Product Development & Research | CPO |
+Krypt is a project focused on developing a local container with hardware-backed key protection, alongside an encrypted wallet and trading system.
 
-## 3. Current Company Objectives
+The project is currently in the prototype development phase, with the goal of building a functional desktop application.
 
-During the current development phase, Krypt's founding team is focused on:
+## 2. Development Plan
 
-1. Developing and assembling a functional prototype.
-2. Adding the API's ( Will be handed to the COO )
-3. Refining the user interface and overall user experience. ( CTO )
-4. Preparing a professional company presentation.  ( Completed )
+The following tools and arrangements will be used during development:
+
+- **Application Format:** The project will be developed as a desktop application and distributed as an executable file.
+- **Development Environment:** Visual Studio Code will be used for coding and development.
+- **Demo Setup:** A team member's laptop will be used to run and demonstrate the application.
+- **AI Assistance:** AI tools may be used to assist with development where appropriate.
+
+## 3. Development Requirements
+
+Team members contributing to the application's development should have the following:
+
+- Visual Studio Code installed.
+- The Live Share extension installed.
+- Basic knowledge of using Visual Studio Code.
+- Familiarity with fundamental coding concepts.
+- A strong commitment to contributing actively to the project.
+
+**Collaboration:** Team members are expected to coordinate their work, communicate regularly, and contribute meaningfully to the development process.
+
+## 4. Current Development Objectives
+
+The founding team is currently focused on:
+
+- Developing and assembling a functional prototype.
+- Integrating the required APIs.
+- Refining the user interface and overall user experience.
+- Preparing and testing the desktop application.
+- Ensuring the application is ready for demonstration and competition evaluation.
+
 ---
 
-**KRYPT – Founding Executive Team**
-
-*Five founders. One vision. One product.*
+**Six founders. One vision. One product.**
